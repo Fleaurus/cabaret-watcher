@@ -1,5 +1,5 @@
 {
- "laatst": "2026-11-29",
+ "laatst": "2026-11-30",
  "genre": "cabaret",
  "shows": {
   "/agenda/seizoen-2026-2027/op-scherp-jasper-van-der-veen": {
@@ -46,10 +46,8 @@
    "tags": [
     "Cabaret"
    ],
-   "uitverkocht": true,
-   "labels": [
-    "uitverkocht"
-   ],
+   "uitverkocht": false,
+   "labels": [],
    "url": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/rare-leeftijd-ricky-koole"
   },
   "/agenda/seizoen-2026-2027/vrouwejaars-2026-yora-rienstra-ea": {
