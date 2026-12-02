@@ -1,24 +1,7 @@
 {
- "laatst": "2026-12-01",
+ "laatst": "2026-12-02",
  "genre": "cabaret",
  "shows": {
-  "/agenda/seizoen-2026-2027/op-scherp-jasper-van-der-veen": {
-   "id": "/agenda/seizoen-2026-2027/op-scherp-jasper-van-der-veen",
-   "titel": "Op Scherp",
-   "artiest": "Jasper van der Veen",
-   "datum": "di 01 dec 2026 - 20:30",
-   "datum_iso": "1-12-2026 20:30:00",
-   "zaal": "Blauwe Zaal",
-   "tags": [
-    "Cabaret"
-   ],
-   "uitverkocht": false,
-   "labels": [
-    "reprise",
-    "reprise"
-   ],
-   "url": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/op-scherp-jasper-van-der-veen"
-  },
   "/agenda/seizoen-2026-2027/oudejaarsconference-2026-claudia-de-breij": {
    "id": "/agenda/seizoen-2026-2027/oudejaarsconference-2026-claudia-de-breij",
    "titel": "Oudejaarsconference 2026",
@@ -110,8 +93,10 @@
    "tags": [
     "Cabaret"
    ],
-   "uitverkocht": false,
-   "labels": [],
+   "uitverkocht": true,
+   "labels": [
+    "uitverkocht"
+   ],
    "url": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/de-hete-brij-live-alex-ploeg-pepijn-schoneveld-en-christine-de-boer"
   },
   "/agenda/seizoen-2026-2027/rudsichtslos-ruud-smulders": {
@@ -288,10 +273,8 @@
    "tags": [
     "Cabaret"
    ],
-   "uitverkocht": true,
-   "labels": [
-    "uitverkocht"
-   ],
+   "uitverkocht": false,
+   "labels": [],
    "url": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/niet-zomaar-een-pubquiz-4-flunknarf"
   },
   "/agenda/seizoen-2026-2027/halve-finale-comedy-talent-award-utrechts-international-comedy-festival": {
@@ -505,9 +488,8 @@
    "tags": [
     "Cabaret"
    ],
-   "uitverkocht": true,
+   "uitverkocht": false,
    "labels": [
-    "uitverkocht",
     "reprise",
     "reprise"
    ],
