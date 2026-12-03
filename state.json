@@ -1,5 +1,5 @@
 {
- "laatst": "2026-12-02",
+ "laatst": "2026-12-03",
  "genre": "cabaret",
  "shows": {
   "/agenda/seizoen-2026-2027/oudejaarsconference-2026-claudia-de-breij": {
@@ -42,10 +42,8 @@
    "tags": [
     "Cabaret"
    ],
-   "uitverkocht": true,
-   "labels": [
-    "uitverkocht"
-   ],
+   "uitverkocht": false,
+   "labels": [],
    "url": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/vrouwejaars-2026-yora-rienstra-ea"
   },
   "/agenda/seizoen-2026-2027/finalistentournee-2026-amsterdams-kleinkunst-festival": {
@@ -77,10 +75,8 @@
     "Verdieping",
     "Toneel"
    ],
-   "uitverkocht": true,
-   "labels": [
-    "uitverkocht"
-   ],
+   "uitverkocht": false,
+   "labels": [],
    "url": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/de-orde-van-de-dag-15-het-nut"
   },
   "/agenda/seizoen-2026-2027/de-hete-brij-live-alex-ploeg-pepijn-schoneveld-en-christine-de-boer": {
@@ -273,8 +269,10 @@
    "tags": [
     "Cabaret"
    ],
-   "uitverkocht": false,
-   "labels": [],
+   "uitverkocht": true,
+   "labels": [
+    "uitverkocht"
+   ],
    "url": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/niet-zomaar-een-pubquiz-4-flunknarf"
   },
   "/agenda/seizoen-2026-2027/halve-finale-comedy-talent-award-utrechts-international-comedy-festival": {
@@ -488,8 +486,9 @@
    "tags": [
     "Cabaret"
    ],
-   "uitverkocht": false,
+   "uitverkocht": true,
    "labels": [
+    "uitverkocht",
     "reprise",
     "reprise"
    ],
