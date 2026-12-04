@@ -1,13 +1,13 @@
 {
- "laatst": "2026-12-03",
+ "laatst": "2026-12-04",
  "genre": "cabaret",
  "shows": {
   "/agenda/seizoen-2026-2027/oudejaarsconference-2026-claudia-de-breij": {
    "id": "/agenda/seizoen-2026-2027/oudejaarsconference-2026-claudia-de-breij",
    "titel": "Oudejaarsconference 2026",
    "artiest": "Claudia de Breij",
-   "datum": "do 03 dec 2026 - 20:00",
-   "datum_iso": "3-12-2026 20:00:00",
+   "datum": "vr 04 dec 2026 - 20:00",
+   "datum_iso": "4-12-2026 20:00:00",
    "zaal": "Grote Zaal",
    "tags": [
     "Cabaret"
@@ -42,8 +42,10 @@
    "tags": [
     "Cabaret"
    ],
-   "uitverkocht": false,
-   "labels": [],
+   "uitverkocht": true,
+   "labels": [
+    "uitverkocht"
+   ],
    "url": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/vrouwejaars-2026-yora-rienstra-ea"
   },
   "/agenda/seizoen-2026-2027/finalistentournee-2026-amsterdams-kleinkunst-festival": {
