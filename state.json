@@ -1,21 +1,7 @@
 {
- "laatst": "2026-12-04",
+ "laatst": "2026-12-05",
  "genre": "cabaret",
  "shows": {
-  "/agenda/seizoen-2026-2027/oudejaarsconference-2026-claudia-de-breij": {
-   "id": "/agenda/seizoen-2026-2027/oudejaarsconference-2026-claudia-de-breij",
-   "titel": "Oudejaarsconference 2026",
-   "artiest": "Claudia de Breij",
-   "datum": "vr 04 dec 2026 - 20:00",
-   "datum_iso": "4-12-2026 20:00:00",
-   "zaal": "Grote Zaal",
-   "tags": [
-    "Cabaret"
-   ],
-   "uitverkocht": false,
-   "labels": [],
-   "url": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/oudejaarsconference-2026-claudia-de-breij"
-  },
   "/agenda/seizoen-2026-2027/rare-leeftijd-ricky-koole": {
    "id": "/agenda/seizoen-2026-2027/rare-leeftijd-ricky-koole",
    "titel": "Rare Leeftijd",
