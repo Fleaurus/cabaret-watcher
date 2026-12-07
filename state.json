@@ -1,21 +1,7 @@
 {
- "laatst": "2026-12-06",
+ "laatst": "2026-12-07",
  "genre": "cabaret",
  "shows": {
-  "/agenda/seizoen-2026-2027/rare-leeftijd-ricky-koole": {
-   "id": "/agenda/seizoen-2026-2027/rare-leeftijd-ricky-koole",
-   "titel": "Rare Leeftijd",
-   "artiest": "Ricky Koole",
-   "datum": "zo 06 dec 2026 - 20:30",
-   "datum_iso": "6-12-2026 20:30:00",
-   "zaal": "Blauwe Zaal",
-   "tags": [
-    "Cabaret"
-   ],
-   "uitverkocht": false,
-   "labels": [],
-   "url": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/rare-leeftijd-ricky-koole"
-  },
   "/agenda/seizoen-2026-2027/vrouwejaars-2026-yora-rienstra-ea": {
    "id": "/agenda/seizoen-2026-2027/vrouwejaars-2026-yora-rienstra-ea",
    "titel": "Vrouwejaars 2026",
@@ -285,9 +271,8 @@
    "tags": [
     "Cabaret"
    ],
-   "uitverkocht": true,
+   "uitverkocht": false,
    "labels": [
-    "uitverkocht",
     "reprise",
     "reprise"
    ],
