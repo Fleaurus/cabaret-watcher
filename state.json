@@ -1,19 +1,21 @@
 {
- "laatst": "2026-12-08",
+ "laatst": "2026-12-09",
  "genre": "cabaret",
  "shows": {
   "/agenda/seizoen-2026-2027/finalistentournee-2026-amsterdams-kleinkunst-festival": {
    "id": "/agenda/seizoen-2026-2027/finalistentournee-2026-amsterdams-kleinkunst-festival",
    "titel": "Finalistentournee 2026",
    "artiest": "Amsterdams Kleinkunst Festival",
-   "datum": "di 08 dec 2026 - 20:30",
-   "datum_iso": "8-12-2026 20:30:00",
+   "datum": "wo 09 dec 2026 - 20:30",
+   "datum_iso": "9-12-2026 20:30:00",
    "zaal": "Blauwe Zaal",
    "tags": [
     "Cabaret"
    ],
-   "uitverkocht": false,
-   "labels": [],
+   "uitverkocht": true,
+   "labels": [
+    "uitverkocht"
+   ],
    "url": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/finalistentournee-2026-amsterdams-kleinkunst-festival"
   },
   "/agenda/seizoen-2026-2027/de-orde-van-de-dag-15-het-nut": {
@@ -253,9 +255,8 @@
    "tags": [
     "Cabaret"
    ],
-   "uitverkocht": true,
+   "uitverkocht": false,
    "labels": [
-    "uitverkocht",
     "reprise",
     "reprise"
    ],
