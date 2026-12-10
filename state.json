@@ -1,23 +1,7 @@
 {
- "laatst": "2026-12-09",
+ "laatst": "2026-12-10",
  "genre": "cabaret",
  "shows": {
-  "/agenda/seizoen-2026-2027/finalistentournee-2026-amsterdams-kleinkunst-festival": {
-   "id": "/agenda/seizoen-2026-2027/finalistentournee-2026-amsterdams-kleinkunst-festival",
-   "titel": "Finalistentournee 2026",
-   "artiest": "Amsterdams Kleinkunst Festival",
-   "datum": "wo 09 dec 2026 - 20:30",
-   "datum_iso": "9-12-2026 20:30:00",
-   "zaal": "Blauwe Zaal",
-   "tags": [
-    "Cabaret"
-   ],
-   "uitverkocht": true,
-   "labels": [
-    "uitverkocht"
-   ],
-   "url": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/finalistentournee-2026-amsterdams-kleinkunst-festival"
-  },
   "/agenda/seizoen-2026-2027/de-orde-van-de-dag-15-het-nut": {
    "id": "/agenda/seizoen-2026-2027/de-orde-van-de-dag-15-het-nut",
    "titel": "De Orde van de Dag #15",
@@ -31,8 +15,10 @@
     "Verdieping",
     "Toneel"
    ],
-   "uitverkocht": false,
-   "labels": [],
+   "uitverkocht": true,
+   "labels": [
+    "uitverkocht"
+   ],
    "url": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/de-orde-van-de-dag-15-het-nut"
   },
   "/agenda/seizoen-2026-2027/de-hete-brij-live-alex-ploeg-pepijn-schoneveld-en-christine-de-boer": {
@@ -124,10 +110,8 @@
    "tags": [
     "Cabaret"
    ],
-   "uitverkocht": true,
-   "labels": [
-    "uitverkocht"
-   ],
+   "uitverkocht": false,
+   "labels": [],
    "url": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/finalistentournee-2026-cameretten"
   },
   "/agenda/seizoen-2026-2027/welkom-ongemak-wim-helsen": {
