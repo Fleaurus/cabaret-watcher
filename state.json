@@ -1,23 +1,7 @@
 {
- "laatst": "2026-12-15",
+ "laatst": "2026-12-16",
  "genre": "cabaret",
  "shows": {
-  "/agenda/seizoen-2026-2027/de-hete-brij-live-alex-ploeg-pepijn-schoneveld-en-christine-de-boer": {
-   "id": "/agenda/seizoen-2026-2027/de-hete-brij-live-alex-ploeg-pepijn-schoneveld-en-christine-de-boer",
-   "titel": "De Hete Brij Live",
-   "artiest": "Alex Ploeg, Pepijn Schoneveld en Christine de Boer",
-   "datum": "di 15 dec 2026 - 20:00",
-   "datum_iso": "15-12-2026 20:00:00",
-   "zaal": "Grote Zaal",
-   "tags": [
-    "Cabaret"
-   ],
-   "uitverkocht": true,
-   "labels": [
-    "uitverkocht"
-   ],
-   "url": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/de-hete-brij-live-alex-ploeg-pepijn-schoneveld-en-christine-de-boer"
-  },
   "/agenda/seizoen-2026-2027/rudsichtslos-ruud-smulders": {
    "id": "/agenda/seizoen-2026-2027/rudsichtslos-ruud-smulders",
    "titel": "RÜDSICHTSLOS",
@@ -175,8 +159,9 @@
    "tags": [
     "Cabaret"
    ],
-   "uitverkocht": false,
+   "uitverkocht": true,
    "labels": [
+    "uitverkocht",
     "reprise",
     "reprise"
    ],
