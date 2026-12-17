@@ -1,5 +1,5 @@
 {
- "laatst": "2026-12-16",
+ "laatst": "2026-12-17",
  "genre": "cabaret",
  "shows": {
   "/agenda/seizoen-2026-2027/rudsichtslos-ruud-smulders": {
@@ -703,8 +703,9 @@
    "tags": [
     "Cabaret"
    ],
-   "uitverkocht": false,
+   "uitverkocht": true,
    "labels": [
+    "uitverkocht",
     "reprise",
     "reprise"
    ],
