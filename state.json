@@ -2,40 +2,6 @@
  "laatst": "2026-12-19",
  "genre": "cabaret",
  "shows": {
-  "/agenda/seizoen-2026-2027/rudsichtslos-ruud-smulders": {
-   "id": "/agenda/seizoen-2026-2027/rudsichtslos-ruud-smulders",
-   "titel": "RÜDSICHTSLOS",
-   "artiest": "Ruud Smulders",
-   "datum": "za 19 dec 2026 - 20:00",
-   "datum_iso": "19-12-2026 20:00:00",
-   "zaal": "Grote Zaal",
-   "tags": [
-    "Cabaret"
-   ],
-   "uitverkocht": true,
-   "labels": [
-    "uitverkocht",
-    "reprise",
-    "reprise"
-   ],
-   "url": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/rudsichtslos-ruud-smulders"
-  },
-  "/agenda/seizoen-2026-2027/zeg-maar-u-de-broers-van-arkel": {
-   "id": "/agenda/seizoen-2026-2027/zeg-maar-u-de-broers-van-arkel",
-   "titel": "Zeg maar U",
-   "artiest": "De Broers van Arkel",
-   "datum": "za 19 dec 2026 - 20:30",
-   "datum_iso": "19-12-2026 20:30:00",
-   "zaal": "Blauwe Zaal",
-   "tags": [
-    "Cabaret"
-   ],
-   "uitverkocht": true,
-   "labels": [
-    "uitverkocht"
-   ],
-   "url": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/zeg-maar-u-de-broers-van-arkel"
-  },
   "/agenda/seizoen-2026-2027/de-nogal-hyperbijzondere-oudejaa-andries-tunru-stefan-hendrikx": {
    "id": "/agenda/seizoen-2026-2027/de-nogal-hyperbijzondere-oudejaa-andries-tunru-stefan-hendrikx",
    "titel": "De nogal hyperbijzondere Oudejaars-improvisatie-extravaganza 2026",
@@ -92,8 +58,9 @@
    "tags": [
     "Cabaret"
    ],
-   "uitverkocht": false,
+   "uitverkocht": true,
    "labels": [
+    "uitverkocht",
     "reprise",
     "reprise"
    ],
@@ -132,6 +99,23 @@
     "reprise"
    ],
    "url": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/mensenmens-daan-van-der-hoeven"
+  },
+  "/agenda/seizoen-2026-2027/zeg-maar-u-de-broers-van-arkel": {
+   "id": "/agenda/seizoen-2026-2027/zeg-maar-u-de-broers-van-arkel",
+   "titel": "Zeg maar U",
+   "artiest": "De Broers van Arkel",
+   "datum": "di 12 jan 2027 - 20:30",
+   "datum_iso": "12-1-2027 20:30:00",
+   "zaal": "Blauwe Zaal",
+   "tags": [
+    "Cabaret"
+   ],
+   "uitverkocht": false,
+   "labels": [
+    "reprise",
+    "reprise"
+   ],
+   "url": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/zeg-maar-u-de-broers-van-arkel"
   },
   "/agenda/seizoen-2026-2027/dekpunt-jan-beuving": {
    "id": "/agenda/seizoen-2026-2027/dekpunt-jan-beuving",
