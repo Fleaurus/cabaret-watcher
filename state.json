@@ -1,5 +1,5 @@
 {
- "laatst": "2026-12-18",
+ "laatst": "2026-12-19",
  "genre": "cabaret",
  "shows": {
   "/agenda/seizoen-2026-2027/rudsichtslos-ruud-smulders": {
@@ -110,10 +110,8 @@
     "Verdieping",
     "Toneel"
    ],
-   "uitverkocht": true,
-   "labels": [
-    "uitverkocht"
-   ],
+   "uitverkocht": false,
+   "labels": [],
    "url": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/de-orde-van-de-dag-16-het-nut"
   },
   "/agenda/seizoen-2026-2027/mensenmens-daan-van-der-hoeven": {
@@ -396,9 +394,8 @@
    "tags": [
     "Cabaret"
    ],
-   "uitverkocht": true,
+   "uitverkocht": false,
    "labels": [
-    "uitverkocht",
     "reprise",
     "reprise"
    ],
