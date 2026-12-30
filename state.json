@@ -2,20 +2,6 @@
  "laatst": "2026-12-30",
  "genre": "cabaret",
  "shows": {
-  "/agenda/seizoen-2026-2027/de-nogal-hyperbijzondere-oudejaa-andries-tunru-stefan-hendrikx": {
-   "id": "/agenda/seizoen-2026-2027/de-nogal-hyperbijzondere-oudejaa-andries-tunru-stefan-hendrikx",
-   "titel": "De nogal hyperbijzondere Oudejaars-improvisatie-extravaganza 2026",
-   "artiest": "Andries Tunru & Stefan Hendrikx",
-   "datum": "wo 30 dec 2026 - 20:00",
-   "datum_iso": "30-12-2026 20:00:00",
-   "zaal": "Grote Zaal",
-   "tags": [
-    "Cabaret"
-   ],
-   "uitverkocht": false,
-   "labels": [],
-   "url": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/de-nogal-hyperbijzondere-oudejaa-andries-tunru-stefan-hendrikx"
-  },
   "/agenda/seizoen-2026-2027/oudejaars-2026-dolf-jansen": {
    "id": "/agenda/seizoen-2026-2027/oudejaars-2026-dolf-jansen",
    "titel": "Oudejaars 2026",
@@ -58,8 +44,9 @@
    "tags": [
     "Cabaret"
    ],
-   "uitverkocht": false,
+   "uitverkocht": true,
    "labels": [
+    "uitverkocht",
     "reprise",
     "reprise"
    ],
@@ -193,9 +180,8 @@
    "tags": [
     "Cabaret"
    ],
-   "uitverkocht": true,
+   "uitverkocht": false,
    "labels": [
-    "uitverkocht",
     "reprise",
     "reprise"
    ],
