@@ -2,22 +2,6 @@
  "laatst": "2026-12-31",
  "genre": "cabaret",
  "shows": {
-  "/agenda/seizoen-2026-2027/oudejaars-2026-dolf-jansen": {
-   "id": "/agenda/seizoen-2026-2027/oudejaars-2026-dolf-jansen",
-   "titel": "Oudejaars 2026",
-   "artiest": "Dolf Jansen",
-   "datum": "do 31 dec 2026 - 14:00",
-   "datum_iso": "31-12-2026 14:00:00",
-   "zaal": "Grote Zaal",
-   "tags": [
-    "Cabaret"
-   ],
-   "uitverkocht": true,
-   "labels": [
-    "uitverkocht"
-   ],
-   "url": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/oudejaars-2026-dolf-jansen"
-  },
   "/agenda/seizoen-2026-2027/finalistentournee-2026-cameretten": {
    "id": "/agenda/seizoen-2026-2027/finalistentournee-2026-cameretten",
    "titel": "Finalistentournee 2026",
